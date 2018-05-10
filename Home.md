@@ -20,8 +20,7 @@ By Anthony Amanse
 
 # Code
 
-* https://github.com/IBM/android-kubernetes-blockchain/wiki/_new
-
+* https://github.com/IBM/android-kubernetes-blockchain
 # Demo
 
 * link to demo video
