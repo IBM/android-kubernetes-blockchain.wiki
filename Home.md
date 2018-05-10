@@ -32,7 +32,9 @@ By Anthony Amanse
 
 # Overview
 
-Two to three sentences about what the code pattern does and uses.
+Modern development requires scalability, resiliency and good management and that's why we chose to use Kubernetes for our Android app's backend. We chose to use Hyperledger Fabric to enable the app with Blockchain capabilities. We used MongoDB for our data storage and RabbitMQ and Redis to optimize Blockchain requests.
+
+This code pattern is for developers who wish to provide data anonymity and security to their consumers.
 
 When the reader has completed this code pattern, they will understand how to:
 
