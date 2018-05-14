@@ -33,7 +33,7 @@ By Anthony Amanse
 
 Modern development requires scalability, resiliency and good management and that's why we chose to use Kubernetes for our Android app's backend. We chose to use Hyperledger Fabric to enable the app with Blockchain capabilities. We used MongoDB for our data storage and RabbitMQ and Redis to optimize Blockchain requests.
 
-This code pattern is for developers who wish to provide data anonymity and security to their users. The users will be more confident to use their app if it gives them more control over their privacy. The developers can also extend the pattern to use the backend from different platforms.
+This code pattern is for developers who wish to provide data anonymity and security to their users. Their users will be more confident to use their app if it gives them more control over their privacy. The developers can also extend the pattern to use the backend from different platforms.
 
 The Android application was used in KubeCon Europe 2018.
 
