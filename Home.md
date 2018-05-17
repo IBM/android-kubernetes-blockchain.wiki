@@ -88,4 +88,6 @@ When you have completed this code pattern, you will understand how to:
 
 # Links
 
-* [title](link): description
+* [Hyperledger Fabric Node SDK](https://fabric-sdk-node.github.io/): Node SDK to interact with the Hyperledger Fabric network.
+* [Google Fit](https://developers.google.com/fit): Give your app the capability to get and update fitness information.
+* [iOS version](https://github.com/IBM/kubecoin): A native iOS version of the app ineracting with the Hyperledger Fabric network.
